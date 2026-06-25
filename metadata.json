@@ -1,0 +1,6 @@
+{
+  "name": "Symmetry Papercut Studio",
+  "description": "An interactive symmetrical paper-cutting canvas and AI generation studio that mirrors drawings instantly and exports SVG vectors for printing or carving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
