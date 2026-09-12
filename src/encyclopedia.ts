@@ -31,7 +31,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "喜鹊",
     nameEn: "Magpie",
     category: "bird",
-    keywords: ["喜鹊", "鹊", "报喜", "喜上眉梢", "magpie"],
+    keywords: ["喜鹊", "鹊", "报喜", "喜上眉梢", "magpie", "xique"],
     symbolism: "报喜之鸟，象征喜事临门。喜上眉梢、双鹊报喜，是最常见的吉祥纹样。",
     symmetry: "vertical",
     halfPaths: [
@@ -49,7 +49,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "仙鹤",
     nameEn: "Crane",
     category: "bird",
-    keywords: ["仙鹤", "鹤", "松鹤延年", "长寿", "crane"],
+    keywords: ["仙鹤", "鹤", "松鹤延年", "长寿", "crane", "xianhe"],
     symbolism: "仙禽之首，象征长寿与高洁。松鹤延年、鹤寿千岁，是祝寿的经典题材。",
     symmetry: "vertical",
     halfPaths: [
@@ -70,7 +70,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "燕子",
     nameEn: "Swallow",
     category: "bird",
-    keywords: ["燕子", "燕", "春燕", "燕子归来", "swallow"],
+    keywords: ["燕子", "燕", "春燕", "燕子归来", "swallow", "yanzi"],
     symbolism: "春的使者，象征幸福与归来。双燕迎春，寓意家庭和睦、春回大地。",
     symmetry: "vertical",
     halfPaths: [
@@ -88,7 +88,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "鸳鸯",
     nameEn: "Mandarin Duck",
     category: "bird",
-    keywords: ["鸳鸯", "恩爱", "夫妻", "鸳鸯戏水", "mandarin duck"],
+    keywords: ["鸳鸯", "恩爱", "夫妻", "鸳鸯戏水", "mandarin duck", "yuanyang"],
     symbolism: "恩爱夫妻的象征，形影不离。鸳鸯戏莲，寓意爱情美满、百年好合。",
     symmetry: "vertical",
     halfPaths: [
@@ -110,7 +110,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "孔雀",
     nameEn: "Peacock",
     category: "bird",
-    keywords: ["孔雀", "孔雀开屏", "吉祥", "peacock"],
+    keywords: ["孔雀", "孔雀开屏", "吉祥", "peacock", "kongque"],
     symbolism: "吉祥之鸟，象征美丽与尊贵。孔雀开屏，寓意前程似锦、大吉大利。",
     symmetry: "vertical",
     halfPaths: [
@@ -153,7 +153,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "蝴蝶",
     nameEn: "Butterfly",
     category: "insect",
-    keywords: ["蝴蝶", "蝶", "蝶舞", "蝴蝶兰", "butterfly"],
+    keywords: ["蝴蝶", "蝶", "蝶舞", "蝴蝶兰", "butterfly", "hudie"],
     symbolism: "幸福与爱情的象征。蝶恋花、双蝶飞舞，寓意自由美满、比翼双飞。",
     symmetry: "vertical",
     halfPaths: [
@@ -176,7 +176,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "玉兔",
     nameEn: "Jade Rabbit",
     category: "animal",
-    keywords: ["兔", "玉兔", "兔子", "卯兔", "rabbit"],
+    keywords: ["兔", "玉兔", "兔子", "卯兔", "rabbit", "yutu"],
     symbolism: "月宫灵物，象征温顺与长寿。玉兔捣药，寓意健康平安、吉祥如意。",
     symmetry: "vertical",
     halfPaths: [
@@ -198,7 +198,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "虎",
     nameEn: "Tiger",
     category: "animal",
-    keywords: ["虎", "老虎", "寅虎", "虎威", "tiger"],
+    keywords: ["虎", "老虎", "寅虎", "虎威", "tiger", "laohu"],
     symbolism: "百兽之王，象征勇猛与威严。虎虎生威，寓意驱邪避灾、刚强不屈。",
     symmetry: "vertical",
     halfPaths: [
@@ -226,7 +226,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "鹿",
     nameEn: "Deer",
     category: "animal",
-    keywords: ["鹿", "梅花鹿", "鹿鸣", "禄", "deer"],
+    keywords: ["鹿", "梅花鹿", "鹿鸣", "禄", "deer", "meihualu", "lu"],
     symbolism: "鹿与禄谐音，象征福禄双全。鹿鸣呦呦，寓意吉祥富贵、加官进禄。",
     symmetry: "vertical",
     halfPaths: [
@@ -257,7 +257,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "蝙蝠",
     nameEn: "Bat",
     category: "animal",
-    keywords: ["蝙蝠", "蝠", "福", "五福临门", "bat"],
+    keywords: ["蝙蝠", "蝠", "福", "五福临门", "bat", "bianfu"],
     symbolism: "蝠与福谐音，象征福气与好运。五蝠临门，寓意五福临门、福从天降。",
     symmetry: "vertical",
     halfPaths: [
@@ -282,7 +282,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "鲤鱼",
     nameEn: "Carp",
     category: "fish",
-    keywords: ["鱼", "鲤鱼", "年年有余", "锦鲤", "carp", "fish"],
+    keywords: ["鱼", "鲤鱼", "年年有余", "锦鲤", "carp", "fish", "liyu"],
     symbolism: "鱼与余谐音，象征富足有余。年年有余、鲤鱼跳龙门，寓意事业腾达。",
     symmetry: "vertical",
     halfPaths: [
@@ -328,7 +328,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "莲花",
     nameEn: "Lotus",
     category: "plant",
-    keywords: ["莲花", "荷花", "莲", "荷", "并蒂莲", "lotus"],
+    keywords: ["莲花", "荷花", "莲", "荷", "并蒂莲", "lotus", "lianhua"],
     symbolism: "出淤泥而不染，象征纯洁与高雅。并蒂莲开，寓意夫妻恩爱、连年有余。",
     symmetry: "vertical",
     halfPaths: [
@@ -348,7 +348,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "梅花",
     nameEn: "Plum Blossom",
     category: "plant",
-    keywords: ["梅花", "梅", "五福梅", "喜上眉梢", "plum"],
+    keywords: ["梅花", "梅", "五福梅", "喜上眉梢", "plum", "meihua"],
     symbolism: "岁寒三友之一，象征坚韧与高洁。梅开五福，寓意五福临门、傲骨凌霜。",
     symmetry: "vertical",
     halfPaths: [
@@ -369,7 +369,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "竹",
     nameEn: "Bamboo",
     category: "plant",
-    keywords: ["竹", "竹子", "竹报平安", "节节高", "bamboo"],
+    keywords: ["竹", "竹子", "竹报平安", "节节高", "bamboo", "zhuzi"],
     symbolism: "岁寒三友之一，象征气节与虚心。竹报平安，寓意节节高升、平安吉祥。",
     symmetry: "vertical",
     halfPaths: [
@@ -397,7 +397,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "菊花",
     nameEn: "Chrysanthemum",
     category: "plant",
-    keywords: ["菊花", "菊", "秋菊", "长寿", "chrysanthemum"],
+    keywords: ["菊花", "菊", "秋菊", "长寿", "chrysanthemum", "juhua"],
     symbolism: "花中隐士，象征长寿与高洁。秋菊傲霜，寓意延年益寿、傲骨长存。",
     symmetry: "vertical",
     halfPaths: [
@@ -420,7 +420,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "寿桃",
     nameEn: "Longevity Peach",
     category: "plant",
-    keywords: ["桃", "寿桃", "仙桃", "蟠桃", "peach"],
+    keywords: ["桃", "寿桃", "仙桃", "蟠桃", "peach", "shoutao"],
     symbolism: "仙家灵果，象征长寿与福寿。寿桃献瑞，寓意福寿双全、万寿无疆。",
     symmetry: "vertical",
     halfPaths: [
@@ -440,7 +440,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "石榴",
     nameEn: "Pomegranate",
     category: "plant",
-    keywords: ["石榴", "多子", "榴开百子", "pomegranate"],
+    keywords: ["石榴", "多子", "榴开百子", "pomegranate", "shiliu"],
     symbolism: "多子多福的象征。榴开百子，寓意子孙满堂、家族兴旺。",
     symmetry: "vertical",
     halfPaths: [
@@ -461,7 +461,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "柿子",
     nameEn: "Persimmon",
     category: "plant",
-    keywords: ["柿子", "柿柿如意", "事事如意", "persimmon"],
+    keywords: ["柿子", "柿柿如意", "事事如意", "persimmon", "shizi"],
     symbolism: "柿与事谐音，象征事事如意。柿柿如意，寓意万事顺心、心想事成。",
     symmetry: "vertical",
     halfPaths: [
@@ -484,7 +484,7 @@ export const ENCYCLOPEDIA: FloraFaunaEntry[] = [
     name: "兰花",
     nameEn: "Orchid",
     category: "plant",
-    keywords: ["兰", "兰花", "君子兰", "orchid"],
+    keywords: ["兰", "兰花", "君子兰", "orchid", "lanhua"],
     symbolism: "花中君子，象征高洁与典雅。空谷幽兰，寓意品格高尚、淡泊名利。",
     symmetry: "vertical",
     halfPaths: [
